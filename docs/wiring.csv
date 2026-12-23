@@ -1,0 +1,16 @@
+Signal,ESP32-S3 GPIO,Function,Verification
+R1,39,Upper red,Original boot log
+G1,13,Upper green,Original boot log
+B1,48,Upper blue,Original boot log
+R2,47,Lower red,Original boot log
+G2,14,Lower green,Original boot log
+B2,21,Lower blue,Original boot log
+A,40,Row address 0,Original boot log
+B,11,Row address 1,Original boot log
+C,41,Row address 2,Original boot log
+D,12,Row address 3,Original boot log
+E,-1,Unused,Original boot log
+LAT,20,Latch / native USB D+ conflict,Original boot log
+OE,1,Output enable,Original boot log
+CLK,42,Shift clock,Original boot log
+GND,Common,Reference,Logical connection only

@@ -1,0 +1,8 @@
+Reference,Quantity,Value / Part,Role,Status
+A1,1,ESP32-S3-WROOM-2 development board,Controller,Existing hardware; physical header mapping pending
+U1 U2,2,SN74ALS241 family DIP-20,13 noninverting buffered signals,Original marked SN74ALS241AN; verify exact suffix and levels before fabrication
+J1,1,2-pin regulated 5 V logic input,Logic supply connector,Proposed; footprint not selected
+J2,1,2x8 HUB75-D 2.54 mm header,Panel data connector,Verify keyed connector and pin 1 orientation
+C1,1,100 uF 10 V polarized,Bulk logic supply decoupling,Proposed value
+C2 C3,2,100 nF ceramic,Local buffer supply decoupling,Proposed
+R1,1,4.7 k ohm,OE input pull-up to 3.3 V,Proposed; verify startup behavior

@@ -1,0 +1,3 @@
+PASS: all 79 expected connected pin/net pairs match KiCad XML netlist.
+PASS: three intentionally unconnected outputs: U2 pins 3, 5, 7.
+ERC: zero errors and zero warnings. No target hardware validation.

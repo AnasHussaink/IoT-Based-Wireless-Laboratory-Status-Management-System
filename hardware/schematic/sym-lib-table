@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "eLab") (type "KiCad") (uri "${KIPRJMOD}/eLab.kicad_sym") (options "") (descr "eLab logical circuit symbols")))

@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/mnt/data/eLab_SmartConnect/Hardware/Schematic/eLab_SmartConnect_Schematic.kicad_sch</source>
+    <date>2026-12-22T19:28:02</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>eLab SmartConnect - HUB75 Interface (Proposed Rev A)</title>
+        <company>University of Siegen | Collaborative project</company>
+        <rev>A - REVIEW</rev>
+        <date>2026-12-22</date>
+        <source>eLab_SmartConnect_Schematic.kicad_sch</source>
+        <comment number="1" value="Functional reconstruction; verify legacy IC pins and board footprint before layout."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="A1">
+      <value>ESP32-S3-WROOM-2 Dev Board</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="ESP32_S3_DevBoard_Logical" description="Logical GPIO and power pins only; actual board footprint and header locations not verified."/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf360a61-a68e-4817-a35d-db2f34fb50db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5V"/>
+            <pin num="GND"/>
+            <pin num="3V3"/>
+            <pin num="39"/>
+            <pin num="13"/>
+            <pin num="48"/>
+            <pin num="47"/>
+            <pin num="14"/>
+            <pin num="21"/>
+            <pin num="40"/>
+            <pin num="11"/>
+            <pin num="41"/>
+            <pin num="12"/>
+            <pin num="42"/>
+            <pin num="20"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100 uF / 10 V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="Bulk_C_Polarized" description="Polarized capacitor; verify polarity and rating"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3cfe6f40-a48b-4840-be2e-7a3fb75e72ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100 nF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="Decoupling_C" description="Non-polar capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc3d7e6e-f4ea-41f9-96d3-ca6a7b9fba48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100 nF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="Decoupling_C" description="Non-polar capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcd9dc5a-4b80-4b4c-8112-74d7361738d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Regulated 5 V logic input</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="Logic_Power_Input" description="External regulated 5 V logic supply; panel power on separate harness."/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3122557-e193-4711-a0b0-e52d38584c2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>HUB75-D 16-pin</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="HUB75_D_2x8" description="HUB75-D 16-pin panel input; pin 8 ground for photographed 64x32 panel, confirm orientation."/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7367c635-cc30-40b3-b3a2-f3de38f4795d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>4.7 k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="Resistor" description="Pull-up resistor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34ad2558-f2a3-447b-ac87-f3dedd39f9f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>SN74ALS241 (verify suffix)</value>
+      <footprint>Package_DIP:DIP-20_W7.62mm</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-20_W7.62mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="SN74ALS241_Reference" description="Noninverting octal buffer with complementary enables. Reference based on TI 241C family. Verify original AN suffix."/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed1494b6-b036-4b9a-bb7b-1695a6a509c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="1"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="10"/>
+            <pin num="18"/>
+            <pin num="16"/>
+            <pin num="14"/>
+            <pin num="12"/>
+            <pin num="9"/>
+            <pin num="7"/>
+            <pin num="5"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>SN74ALS241 (verify suffix)</value>
+      <footprint>Package_DIP:DIP-20_W7.62mm</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-20_W7.62mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="eLab" part="SN74ALS241_Reference" description="Noninverting octal buffer with complementary enables. Reference based on TI 241C family. Verify original AN suffix."/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="eLab_SmartConnect_Schematic.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f9639d4-22ce-45fc-b14f-4c17416a6799</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="1"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="10"/>
+            <pin num="18"/>
+            <pin num="16"/>
+            <pin num="14"/>
+            <pin num="12"/>
+            <pin num="9"/>
+            <pin num="7"/>
+            <pin num="5"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="eLab" part="Bulk_C_Polarized">
+      <description>Polarized capacitor; verify polarity and rating</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Bulk_C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor; verify polarity and rating</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="eLab" part="Decoupling_C">
+      <description>Non-polar capacitor</description>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">Decoupling_C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Non-polar capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="eLab" part="ESP32_S3_DevBoard_Logical">
+      <description>Logical GPIO and power pins only; actual board footprint and header locations not verified.</description>
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">ESP32_S3_DevBoard_Logical</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Logical GPIO and power pins only; actual board footprint and header locations not verified.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GPIO1" type="output"/>
+        <pin num="3V3" name="3V3" type="power_out"/>
+        <pin num="5V" name="5V" type="power_in"/>
+        <pin num="11" name="GPIO11" type="output"/>
+        <pin num="12" name="GPIO12" type="output"/>
+        <pin num="13" name="GPIO13" type="output"/>
+        <pin num="14" name="GPIO14" type="output"/>
+        <pin num="20" name="GPIO20" type="output"/>
+        <pin num="21" name="GPIO21" type="output"/>
+        <pin num="39" name="GPIO39" type="output"/>
+        <pin num="40" name="GPIO40" type="output"/>
+        <pin num="41" name="GPIO41" type="output"/>
+        <pin num="42" name="GPIO42" type="output"/>
+        <pin num="47" name="GPIO47" type="output"/>
+        <pin num="48" name="GPIO48" type="output"/>
+        <pin num="GND" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="eLab" part="HUB75_D_2x8">
+      <description>HUB75-D 16-pin panel input; pin 8 ground for photographed 64x32 panel, confirm orientation.</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">HUB75_D_2x8</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">HUB75-D 16-pin panel input; pin 8 ground for photographed 64x32 panel, confirm orientation.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="R1" type="passive"/>
+        <pin num="2" name="G1" type="passive"/>
+        <pin num="3" name="B1" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="R2" type="passive"/>
+        <pin num="6" name="G2" type="passive"/>
+        <pin num="7" name="B2" type="passive"/>
+        <pin num="8" name="GND" type="passive"/>
+        <pin num="9" name="A" type="passive"/>
+        <pin num="10" name="B" type="passive"/>
+        <pin num="11" name="C" type="passive"/>
+        <pin num="12" name="D" type="passive"/>
+        <pin num="13" name="CLK" type="passive"/>
+        <pin num="14" name="LAT" type="passive"/>
+        <pin num="15" name="OE" type="passive"/>
+        <pin num="16" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="eLab" part="Logic_Power_Input">
+      <description>External regulated 5 V logic supply; panel power on separate harness.</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Logic_Power_Input</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">External regulated 5 V logic supply; panel power on separate harness.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+5V" type="power_out"/>
+        <pin num="2" name="GND" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="eLab" part="Resistor">
+      <description>Pull-up resistor</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Pull-up resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="eLab" part="SN74ALS241_Reference">
+      <description>Noninverting octal buffer with complementary enables. Reference based on TI 241C family. Verify original AN suffix.</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74ALS241_Reference</field>
+        <field name="Footprint">Package_DIP:DIP-20_W7.62mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Noninverting octal buffer with complementary enables. Reference based on TI 241C family. Verify original AN suffix.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{1OE}" type="input"/>
+        <pin num="2" name="1A1" type="input"/>
+        <pin num="3" name="2Y4" type="tri_state"/>
+        <pin num="4" name="1A2" type="input"/>
+        <pin num="5" name="2Y3" type="tri_state"/>
+        <pin num="6" name="1A3" type="input"/>
+        <pin num="7" name="2Y2" type="tri_state"/>
+        <pin num="8" name="1A4" type="input"/>
+        <pin num="9" name="2Y1" type="tri_state"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="2A1" type="input"/>
+        <pin num="12" name="1Y4" type="tri_state"/>
+        <pin num="13" name="2A2" type="input"/>
+        <pin num="14" name="1Y3" type="tri_state"/>
+        <pin num="15" name="2A3" type="input"/>
+        <pin num="16" name="1Y2" type="tri_state"/>
+        <pin num="17" name="2A4" type="input"/>
+        <pin num="18" name="1Y1" type="tri_state"/>
+        <pin num="19" name="2OE" type="input"/>
+        <pin num="20" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="eLab">
+      <uri>${KIPRJMOD}/eLab.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3_REF" class="Default">
+      <node ref="A1" pin="3V3" pinfunction="3V3_3V3" pintype="power_out"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/+5V_LOGIC" class="Default">
+      <node ref="A1" pin="5V" pinfunction="5V_5V" pintype="power_in"/>
+      <node ref="C1" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="+5V_1" pintype="power_out"/>
+      <node ref="U1" pin="19" pinfunction="2OE_19" pintype="input"/>
+      <node ref="U1" pin="20" pinfunction="VCC_20" pintype="power_in"/>
+      <node ref="U2" pin="19" pinfunction="2OE_19" pintype="input"/>
+      <node ref="U2" pin="20" pinfunction="VCC_20" pintype="power_in"/>
+    </net>
+    <net code="3" name="/ESP_A" class="Default">
+      <node ref="A1" pin="40" pinfunction="GPIO40_40" pintype="output"/>
+      <node ref="U1" pin="15" pinfunction="2A3_15" pintype="input"/>
+    </net>
+    <net code="4" name="/ESP_B" class="Default">
+      <node ref="A1" pin="11" pinfunction="GPIO11_11" pintype="output"/>
+      <node ref="U1" pin="17" pinfunction="2A4_17" pintype="input"/>
+    </net>
+    <net code="5" name="/ESP_B1" class="Default">
+      <node ref="A1" pin="48" pinfunction="GPIO48_48" pintype="output"/>
+      <node ref="U1" pin="6" pinfunction="1A3_6" pintype="input"/>
+    </net>
+    <net code="6" name="/ESP_B2" class="Default">
+      <node ref="A1" pin="21" pinfunction="GPIO21_21" pintype="output"/>
+      <node ref="U1" pin="13" pinfunction="2A2_13" pintype="input"/>
+    </net>
+    <net code="7" name="/ESP_C" class="Default">
+      <node ref="A1" pin="41" pinfunction="GPIO41_41" pintype="output"/>
+      <node ref="U2" pin="2" pinfunction="1A1_2" pintype="input"/>
+    </net>
+    <net code="8" name="/ESP_CLK" class="Default">
+      <node ref="A1" pin="42" pinfunction="GPIO42_42" pintype="output"/>
+      <node ref="U2" pin="6" pinfunction="1A3_6" pintype="input"/>
+    </net>
+    <net code="9" name="/ESP_D" class="Default">
+      <node ref="A1" pin="12" pinfunction="GPIO12_12" pintype="output"/>
+      <node ref="U2" pin="4" pinfunction="1A2_4" pintype="input"/>
+    </net>
+    <net code="10" name="/ESP_G1" class="Default">
+      <node ref="A1" pin="13" pinfunction="GPIO13_13" pintype="output"/>
+      <node ref="U1" pin="4" pinfunction="1A2_4" pintype="input"/>
+    </net>
+    <net code="11" name="/ESP_G2" class="Default">
+      <node ref="A1" pin="14" pinfunction="GPIO14_14" pintype="output"/>
+      <node ref="U1" pin="11" pinfunction="2A1_11" pintype="input"/>
+    </net>
+    <net code="12" name="/ESP_LAT" class="Default">
+      <node ref="A1" pin="20" pinfunction="GPIO20_20" pintype="output"/>
+      <node ref="U2" pin="8" pinfunction="1A4_8" pintype="input"/>
+    </net>
+    <net code="13" name="/ESP_OE" class="Default">
+      <node ref="A1" pin="1" pinfunction="GPIO1_1" pintype="output"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="2A1_11" pintype="input"/>
+    </net>
+    <net code="14" name="/ESP_R1" class="Default">
+      <node ref="A1" pin="39" pinfunction="GPIO39_39" pintype="output"/>
+      <node ref="U1" pin="2" pinfunction="1A1_2" pintype="input"/>
+    </net>
+    <net code="15" name="/ESP_R2" class="Default">
+      <node ref="A1" pin="47" pinfunction="GPIO47_47" pintype="output"/>
+      <node ref="U1" pin="8" pinfunction="1A4_8" pintype="input"/>
+    </net>
+    <net code="16" name="/GND" class="Default">
+      <node ref="A1" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="C1" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="power_out"/>
+      <node ref="J2" pin="16" pinfunction="GND_16" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="J2" pin="8" pinfunction="GND_8" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="~{1OE}_1" pintype="input"/>
+      <node ref="U1" pin="10" pinfunction="GND_10" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="~{1OE}_1" pintype="input"/>
+      <node ref="U2" pin="10" pinfunction="GND_10" pintype="power_in"/>
+      <node ref="U2" pin="13" pinfunction="2A2_13" pintype="input"/>
+      <node ref="U2" pin="15" pinfunction="2A3_15" pintype="input"/>
+      <node ref="U2" pin="17" pinfunction="2A4_17" pintype="input"/>
+    </net>
+    <net code="17" name="/PANEL_A" class="Default">
+      <node ref="J2" pin="9" pinfunction="A_9" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="2Y3_5" pintype="tri_state"/>
+    </net>
+    <net code="18" name="/PANEL_B" class="Default">
+      <node ref="J2" pin="10" pinfunction="B_10" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="2Y4_3" pintype="tri_state"/>
+    </net>
+    <net code="19" name="/PANEL_B1" class="Default">
+      <node ref="J2" pin="3" pinfunction="B1_3" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="1Y3_14" pintype="tri_state"/>
+    </net>
+    <net code="20" name="/PANEL_B2" class="Default">
+      <node ref="J2" pin="7" pinfunction="B2_7" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="2Y2_7" pintype="tri_state"/>
+    </net>
+    <net code="21" name="/PANEL_C" class="Default">
+      <node ref="J2" pin="11" pinfunction="C_11" pintype="passive"/>
+      <node ref="U2" pin="18" pinfunction="1Y1_18" pintype="tri_state"/>
+    </net>
+    <net code="22" name="/PANEL_CLK" class="Default">
+      <node ref="J2" pin="13" pinfunction="CLK_13" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="1Y3_14" pintype="tri_state"/>
+    </net>
+    <net code="23" name="/PANEL_D" class="Default">
+      <node ref="J2" pin="12" pinfunction="D_12" pintype="passive"/>
+      <node ref="U2" pin="16" pinfunction="1Y2_16" pintype="tri_state"/>
+    </net>
+    <net code="24" name="/PANEL_G1" class="Default">
+      <node ref="J2" pin="2" pinfunction="G1_2" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="1Y2_16" pintype="tri_state"/>
+    </net>
+    <net code="25" name="/PANEL_G2" class="Default">
+      <node ref="J2" pin="6" pinfunction="G2_6" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="2Y1_9" pintype="tri_state"/>
+    </net>
+    <net code="26" name="/PANEL_LAT" class="Default">
+      <node ref="J2" pin="14" pinfunction="LAT_14" pintype="passive"/>
+      <node ref="U2" pin="12" pinfunction="1Y4_12" pintype="tri_state"/>
+    </net>
+    <net code="27" name="/PANEL_OE" class="Default">
+      <node ref="J2" pin="15" pinfunction="OE_15" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="2Y1_9" pintype="tri_state"/>
+    </net>
+    <net code="28" name="/PANEL_R1" class="Default">
+      <node ref="J2" pin="1" pinfunction="R1_1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="1Y1_18" pintype="tri_state"/>
+    </net>
+    <net code="29" name="/PANEL_R2" class="Default">
+      <node ref="J2" pin="5" pinfunction="R2_5" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="1Y4_12" pintype="tri_state"/>
+    </net>
+    <net code="30" name="unconnected-(U2-2Y2-Pad7)" class="Default">
+      <node ref="U2" pin="7" pinfunction="2Y2_7" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(U2-2Y3-Pad5)" class="Default">
+      <node ref="U2" pin="5" pinfunction="2Y3_5" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(U2-2Y4-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="2Y4_3" pintype="tri_state+no_connect"/>
+    </net>
+  </nets>
+</export>

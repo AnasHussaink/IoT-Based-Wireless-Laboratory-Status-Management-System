@@ -1,0 +1,10 @@
+.pio/
+.vscode/
+__pycache__/
+private-originals/
+*.bin
+*.elf
+*.map
+*-backups/
+*.kicad_prl
+~$*
