@@ -1,3 +1,7 @@
+
+
+
+
 <div align="center">
 
 # IoT-Based Wireless Laboratory Status Management System
@@ -21,8 +25,7 @@ A complete wireless status system for the university electronics lab. Press one 
 </div>
 
 ## Video demonstration
-
-**[▶ Watch the full video](docs/media/eLab_SmartConnect_Demo.mp4)** (1 min 12 s, with sound and captions). It covers the problem, the idea, how the system works, how it was built, and the real signs changing.
+https://github.com/user-attachments/assets/7f5d7dce-f92a-4306-afb3-d2581de87193
 
 <div align="center">
 <img src="docs/media/demo.gif" alt="Press the green button: the website, the status box and the LED sign all change to open" width="560">
